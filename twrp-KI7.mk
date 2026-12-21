@@ -40,7 +40,7 @@ $(call inherit-product, device/tecno/KI7/device.mk)
 
 # Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := KI7
-PRODUCT_NAME := twrp_KI7
+PRODUCT_NAME := twrp-KI7-eng
 PRODUCT_BRAND := TECNO
 PRODUCT_MODEL := TECNO KI7
 PRODUCT_MANUFACTURER := TECNO
